@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Data and outputs
+data/
+datasets/
+output/
+results/
+logs/
+
+# Model / cache files
+*.bin
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# Environment variables
+.env

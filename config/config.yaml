@@ -1,0 +1,21 @@
+models:
+  - "sentence-transformers/all-mpnet-base-v2"
+  - "sentence-transformers/all-MiniLM-L6-v2"
+  - "BAAI/bge-base-en-v1.5"
+  - "intfloat/e5-base-v2"
+  - "thenlper/gte-base"
+
+output:
+  results_dir: "results"
+  sgi_file: "SGI.csv"
+  metrics_file: "metrics.csv"
+  correlation_file: "correlation.csv"
+
+sgi:
+  epsilon: 1.0e-8
+
+ece:
+  n_bins: 10
+
+nli:
+  model: "cross-encoder/nli-deberta-v3-base"
